@@ -21,6 +21,14 @@ To demonstrate Shannon's condition for perfect secrecy ($\Pr(M = m \mid C = c) =
 - **KL Divergence $D_{\text{KL}}(P_C \,\Vert{}\, U_6)$:** Measures deviation of the empirical ciphertext distribution from a uniform distribution over $\{0..5\}$.
 - **Reconstruction Metrics:** Evaluates symbol recovery accuracy (%) and Log-Spectral Distance (LSD in dB) between original and vocoder-synthesized speech.
 
+## Outputs
+
+- **Console Report:** Prints frame counts, $H(M)$, $H(C)$, $I(M; C)$, $D_{\text{KL}}$, symbol recovery accuracy, and Log-Spectral Distance.
+- **`results/reconstructed.wav`:** Audio file containing the decrypted vocoder speech.
+- **`results/sigsaly_analysis.png`:** Four-panel diagnostic figure showing time-domain waveform reconstruction, the intercepted base-6 ciphertext matrix, marginal symbol distributions, and the conditional probability matrix $P(C = c \mid M = m)$.
+
+![SIGSALY Prototype Analysis](results/sigsaly_analysis.png)
+
 ## Project Structure
 
 ```text
